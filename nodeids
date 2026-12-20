@@ -1,0 +1,14 @@
+[
+  "tests/test_app.py::test_camera_start_surfaces_missing_model_dependency",
+  "tests/test_app.py::test_dashboard_and_status_load_without_gpio_or_model",
+  "tests/test_app.py::test_detection_and_sensor_csv_exports",
+  "tests/test_app.py::test_invalid_settings_and_simulation_values_are_rejected",
+  "tests/test_app.py::test_pi_mode_requires_pi_drivers_without_affecting_simulation",
+  "tests/test_app.py::test_real_webcam_open_failure_is_reported_without_claiming_success",
+  "tests/test_app.py::test_sensor_settings_and_history_survive_app_restart",
+  "tests/test_app.py::test_simulation_controls_persist_to_database",
+  "tests/test_app.py::test_webcam_initialization_exception_is_reported_and_capture_released",
+  "tests/test_services.py::test_combined_alert_is_rearmed_only_after_detection_clears",
+  "tests/test_services.py::test_detector_loads_model_lazily_and_returns_box_coordinates",
+  "tests/test_services.py::test_event_processor_stores_motion_transitions_and_combined_alerts"
+]
